@@ -7,7 +7,7 @@ My practical penetration testing learning journey.
 | Machine | Skills | Status |
 |---|---|---|
 | Meow | Nmap, Telnet, Linux | Completed |
-| Fawn | FTP | Pending |
+| Fawn | FTP, Anonymous Authentication | Completed |
 | Dancing | SMB | Pending |
 | Redeemer | Redis | Pending |
 | Explosion | RDP | Pending |
@@ -24,3 +24,4 @@ My practical penetration testing learning journey.
 - Vulnerability assessment
 - Privilege escalation
 - Penetration testing methodology
+
